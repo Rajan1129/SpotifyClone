@@ -5,12 +5,17 @@
     padding: 0px;
     background-color: black;
 }
+#nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
 .logo img{
     align-items: center;
     position: absolute;
     top: 150px;
-    left: 31%;
+    left: 55%;
     justify-content: center;
     filter: invert(1);
     background: white;
@@ -20,12 +25,12 @@
     color: white;
     position: relative;
     top: 210px;
-    left: 27%;
+    /* left: 27%; */
+    text-align: center;
 }
 .signup button{
     position: relative;
     top: 220px;
-    left: 23%;
     background-color: #28a757;
     border: 5px solid #28a757;
     border-radius: 30px;
@@ -33,6 +38,7 @@
     margin: 10px 10px;
     cursor: pointer;
     font-size: 12px;
+    
 }
 .signup button a{
     color: white;
@@ -49,7 +55,6 @@
 .buttons button{
     position: relative;
     top: 220px;
-    left: 23%;
     color: white;
     border-radius: 30px;
     border: 1px solid rgb(172, 168, 168);
@@ -68,8 +73,9 @@
     color: white;
     cursor: pointer;
     position: relative;
+    text-align: center;
     top: 240px;
-    left: 32%;
+
 }
 .login:hover{
     color: rgb(170, 165, 165);
